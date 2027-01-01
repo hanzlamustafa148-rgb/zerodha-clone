@@ -81,14 +81,4 @@ Routes marked with a lock need the login token in the `Authorization` header.
 - Updating holdings after a buy order
 - Live stock prices
 
-## Credits
 
-Based on [Zerodha-clone by Jenil Desai](https://github.com/Jenil-Desai/Zerodha-clone), which its README states is under the MIT License. The original follows Apna College's Delta course.
-
-Changes in this version:
-
-- Runs fully locally, with one-click start on Windows and automatic sample data
-- Fixed the Buy window crash and the profile menu logging users out
-- Orders page refreshes every 3 seconds instead of sending requests nonstop
-- Passwords are no longer printed in the server log
-- Works on Node.js 26
