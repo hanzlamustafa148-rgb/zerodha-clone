@@ -1,0 +1,9 @@
+Zerodha clone - quick start
+
+START:  double-click start.bat and keep the black window open.
+        Website    http://localhost:3000
+        Dashboard  http://localhost:3001  (register first)
+STOP:   press Ctrl+C in the window, or close it.
+
+AFTER EDITING frontend or dashboard code: delete that folder's "build"
+folder and run start.bat again.

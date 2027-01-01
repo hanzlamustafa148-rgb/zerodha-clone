@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# production builds (start.bat creates them)
+build/
+
+# environment files
+.env
+.env.*
+
+# logs and misc
+*.log
+.DS_Store
+coverage/
+*.zip
